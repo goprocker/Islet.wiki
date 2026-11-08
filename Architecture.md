@@ -26,6 +26,8 @@ build/          installer script (firewall rule), signing helpers
 - **Agents:** `hooks/islet-hook.js` POSTs each hook event to `127.0.0.1:47321`, where `src/claude-bridge.js` checks its token and updates the sessions. Permission requests are held so you can Allow / Deny in the notch.
 - **Notifications:** Windows has no listener API for unpackaged apps, so `src/notifications.js` reads the notification database read-only and turns Windows' own banners off while Islet runs (restored on quit).
 - **Window shape:** `src/shape.js` cuts the window to the pill with `setShape`, so clicks outside it reach the desktop.
+- **Agent releases:** `src/agent-updates.js` checks the npm registry for new Claude Code and Codex versions (only for agents with a config folder in your home directory) and shows a pop-up once per new version.
+- **Phone drop:** `src/phone-drop.js` serves a LAN page for 10 minutes; callers that start it while it is still binding share one startup and get the same URL.
 - **Config:** `%APPDATA%\islet\config.json`, watched for hand edits; a file that can't be read is never overwritten.
 
 ## The notch
