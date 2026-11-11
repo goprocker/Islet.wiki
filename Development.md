@@ -16,7 +16,7 @@ Code changes apply on restart. Quit any installed Islet first, since only one co
 ## Test
 
 ```powershell
-npm test                            # node --test test/*.test.js (359 tests in 51 files)
+npm test                            # node --test test/*.test.js (361 tests in 52 files)
 node scripts/check-build-files.js   # also run by CI
 ```
 
