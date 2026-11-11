@@ -2,7 +2,7 @@
 
 Islet is a Dynamic-Island-style notch for Windows 10 and 11: music, Claude Code and Codex sessions, notifications, battery, search and a dock of small tools, in one pill at the top of the screen.
 
-- **Download:** [latest release](https://github.com/goprocker/Islet/releases/latest) · **Website:** [islet.loopfound.in](https://islet.loopfound.in) · **Guide:** [Islet-Guide.pdf](https://github.com/goprocker/Islet/blob/main/Islet-Guide.pdf)
+- **Download:** [latest release](https://github.com/goprocker/Islet/releases/latest) · **Website:** [islet.loopfound.in](https://islet.loopfound.in) · **Guide:** [Islet-Guide.pdf](https://github.com/goprocker/Islet/blob/main/Islet-Guide.pdf) (also in the tray menu → **User guide (PDF)**) · **Current version:** 2.3.6
 
 ## Using Islet
 - [[Installing]]: installer, SmartScreen, running from source, uninstalling

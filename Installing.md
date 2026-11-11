@@ -12,6 +12,8 @@ The installer also adds a firewall rule named **Islet Phone drop** (private netw
 
 Updates download from GitHub Releases by themselves and install when you quit Islet.
 
+The user guide comes with the installer: tray → **User guide (PDF)**.
+
 ### SmartScreen and Smart App Control
 
 The installer isn't code-signed yet, so:
